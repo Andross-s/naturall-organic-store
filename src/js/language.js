@@ -1,6 +1,7 @@
 // Language handler for Oh My Cookness website
+// Runs after partials are loaded (dev: fetch, build: inlined by Vite)
 
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('partialsLoaded', function() {
     // Define translations
     const translations = {
         en: {
